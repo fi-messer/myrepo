@@ -1,6 +1,6 @@
 ---
 title: "myrepo practice markdown"
-output: html_document
+output: github_document
 date: "2026-08-26"
 ---
 
